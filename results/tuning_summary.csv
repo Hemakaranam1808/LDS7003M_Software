@@ -1,0 +1,4 @@
+Model,combos,"best CV RMSE (3-fold, 40k)",best params
+Multiple Linear Regression,5,236.14746959467777,"{""alpha"": 100}"
+Random Forest,6,254.87192251307158,"{""max_depth"": 12, ""max_features"": 0.5, ""min_samples_leaf"": 3}"
+Gradient Boosting,18,228.53508458129576,"{""learning_rate"": 0.1, ""max_iter"": 400, ""max_leaf_nodes"": 8}"

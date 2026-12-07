@@ -1,0 +1,6 @@
+params,mean_test_score,std_test_score,rank_test_score
+{'regressor__model__alpha': 0.1},-236.432726620131,6.76069432130398,4
+{'regressor__model__alpha': 1},-236.4233976491606,6.761261425679564,3
+{'regressor__model__alpha': 10},-236.34902250199949,6.76829036759855,2
+{'regressor__model__alpha': 100},-236.14746959467777,6.836456037287837,1
+{'regressor__model__alpha': 1000},-240.00025707631917,6.756221115995508,5

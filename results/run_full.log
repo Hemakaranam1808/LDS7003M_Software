@@ -1,0 +1,20 @@
+[15:27:18] loaded 100000 rows; missing=0; dup=0
+[15:27:21] features raw=39 encoded=77 train=80000 test=20000
+[15:27:23] CV Multiple Linear Regression: RMSE=230.7 MAE=147.7 R2=0.8427 (3s)
+[15:28:35] CV Random Forest: RMSE=240.6 MAE=157.7 R2=0.8289 (72s)
+[15:28:49] CV Gradient Boosting: RMSE=223.2 MAE=141.5 R2=0.8527 (14s)
+[15:28:55] RFECV optimal=54/77 (6s)
+[15:28:57] GridSearch Multiple Linear Regression: best={'alpha': 100} RMSE=236.1 (5 combos, 2s)
+[15:31:20] GridSearch Random Forest: best={'max_depth': 20, 'max_features': 0.5, 'min_samples_leaf': 3} RMSE=250.1 (12 combos, 142s)
+[15:32:58] GridSearch Gradient Boosting: best={'learning_rate': 0.1, 'max_iter': 400, 'max_leaf_nodes': 8} RMSE=228.5 (18 combos, 98s)
+[15:32:58] TEST Multiple Linear Regression | Baseline (all features): RMSE=207.1 MAE=145.5 R2=0.8701
+[15:32:58] TEST Multiple Linear Regression | Tuned (all features): RMSE=206.9 MAE=145.5 R2=0.8704
+[15:32:59] TEST Multiple Linear Regression | Tuned + RFE features: RMSE=207.0 MAE=145.4 R2=0.8703
+[15:33:22] TEST Random Forest | Baseline (all features): RMSE=217.0 MAE=154.8 R2=0.8574
+[15:33:44] TEST Random Forest | Tuned (all features): RMSE=216.8 MAE=154.4 R2=0.8576
+[15:33:59] TEST Random Forest | Tuned + RFE features: RMSE=215.4 MAE=153.4 R2=0.8595
+[15:34:02] TEST Gradient Boosting | Baseline (all features): RMSE=199.2 MAE=139.2 R2=0.8798
+[15:34:08] TEST Gradient Boosting | Tuned (all features): RMSE=197.5 MAE=137.8 R2=0.8819
+[15:34:13] TEST Gradient Boosting | Tuned + RFE features: RMSE=197.2 MAE=137.6 R2=0.8822
+[15:34:13] best model: Gradient Boosting
+[15:34:30] DONE in 7.2 min
